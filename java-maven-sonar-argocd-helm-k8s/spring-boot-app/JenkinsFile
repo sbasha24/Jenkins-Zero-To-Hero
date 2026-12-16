@@ -1,7 +1,7 @@
 pipeline {
 agent {
     docker {
-        image 'custom-maven-docker-agent:v1'
+        image 'custom-maven-docker-agent:v2'
         args '--user 104:109 --group-add 110 -v /var/run/docker.sock:/var/run/docker.sock'
     }
 }
